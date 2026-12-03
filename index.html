@@ -21,343 +21,177 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-<div class="nt-root" style="position: relative; background: #050505; color: #f2f2f2; font-family: 'Bricolage Grotesque', system-ui, sans-serif; overflow: hidden">
-<svg width="0" height="0" style="position: absolute" aria-hidden="true"><defs>
-<linearGradient id="ntChrome" gradientUnits="userSpaceOnUse" x1="2" y1="2" x2="22" y2="22"><stop offset="0" stop-color="#ffffff"></stop><stop offset="0.3" stop-color="#9a9a9a"></stop><stop offset="0.5" stop-color="#2e2e2e"></stop><stop offset="0.7" stop-color="#d9d9d9"></stop><stop offset="1" stop-color="#6a6a6a"></stop></linearGradient>
-</defs></svg>
+<div class="ambient" aria-hidden="true"></div>
 
-<!-- AMBIENT BACKGROUND -->
-<div class="nt-bg" aria-hidden="true" style="position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden">
-<div style="position: absolute; width: 60vmax; height: 60vmax; left: -12vmax; top: -18vmax; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0) 62%); animation: ntDrift1 38s ease-in-out infinite alternate"></div>
-<div style="position: absolute; width: 55vmax; height: 55vmax; right: -16vmax; bottom: -22vmax; border-radius: 50%; background: radial-gradient(circle, rgba(170,185,210,0.06) 0%, rgba(170,185,210,0) 62%); animation: ntDrift2 46s ease-in-out infinite alternate"></div>
-<div style="position: absolute; inset: -64px; background-image: radial-gradient(rgba(255,255,255,0.11) 1px, transparent 1.3px); background-size: 32px 32px; -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 0%, transparent 72%); mask-image: radial-gradient(ellipse at 50% 45%, #000 0%, transparent 72%); animation: ntPan 14s linear infinite"></div>
-<div style="position: absolute; top: 0; bottom: 0; left: -45vw; width: 45vw; background: linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.035) 50%, rgba(255,255,255,0) 100%); animation: ntSweep 22s cubic-bezier(.6,0,.4,1) infinite"></div>
-</div>
-
-<!-- NAV -->
-<header style="max-width: 1320px; margin: 0 auto; padding: 24px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
-<a href="#top" aria-label="Nocta Technologies home" style="display: flex; align-items: center"><img src="assets/logo.png" alt="Nocta Technologies" style="height: 40px; width: auto; display: block"></a>
-<nav class="nt-nav-links" style="gap: 36px; font-size: 14px; letter-spacing: 0.02em">
-<a href="#who" style="text-decoration: none">Who we help</a>
-<a href="#services" style="text-decoration: none">Services</a>
-<a href="#work" style="text-decoration: none">Our work</a>
-<a href="#approach" style="text-decoration: none">How it works</a>
-<a href="#contact" style="text-decoration: none">Contact</a>
+<header class="nav">
+<div class="nav-inner">
+<a href="#top" class="nav-logo" aria-label="Nocta Technologies home"><img src="assets/logo.png" alt="Nocta Technologies"></a>
+<nav class="nav-links" aria-label="Main">
+<a href="#who">Who we help</a><a href="#services">Services</a><a href="#work">Our work</a><a href="#approach">How it works</a><a href="#contact">Contact</a>
 </nav>
-<a href="https://wa.me/2348059972719" target="_blank" rel="noopener" style="text-decoration: none; background: linear-gradient(135deg, #FF4A1C 0%, #F01438 100%); box-shadow: 0 0 28px #FF4A1C73; color: #0a0003; font-size: 14px; font-weight: 600; padding: 14px 24px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; border-radius: 999px">Send a message</a>
+<a href="https://wa.me/2348059972719" target="_blank" rel="noopener" class="btn btn-accent btn-sm">Send a message</a>
+</div>
 </header>
 
-<!-- HERO -->
-<section id="top" class="hero-wrap">
-<div class="hero">
-<div class="hero-labels"><span>FIX</span><span class="nt-hide-sm">IMPROVE</span><span class="nt-hide-sm">GROW</span><span>BUILD</span></div>
+<main>
+<section id="top" class="hero">
+<div class="hero-labels" aria-hidden="true"><span>FIX</span><span class="hide-sm">IMPROVE</span><span class="hide-sm">GROW</span><span>BUILD</span></div>
 <div class="hero-grid">
 <div class="hero-copy">
-<span class="hero-pill nt-in" aria-label="For startups, SMEs and enterprises"><span class="hero-dot"></span><span>Startups</span><i></i><span>SMEs</span><i></i><span>Enterprises</span></span>
-<h1 class="hero-title nt-in nt-d1">WE FIX WHAT SLOWS YOUR BUSINESS <span class="nt-chrome">DOWN.</span></h1>
-<p class="hero-text nt-in nt-d2">Broken tools, slow processes, sales that won't grow? Nocta Tech helps you fix problems fast, work smarter and reach more customers.</p>
-<div class="hero-ctas nt-in nt-d3">
-<a href="#contact" class="btn btn-light">Get started <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<span class="hero-pill in" aria-label="For startups, SMEs and enterprises"><span class="hero-dot"></span><span>Startups</span><i></i><span>SMEs</span><i></i><span>Enterprises</span></span>
+<h1 class="hero-title in d1">WE FIX WHAT SLOWS YOUR BUSINESS <span class="nt-chrome">DOWN.</span></h1>
+<p class="hero-text in d2">Broken tools, slow processes, sales that won't grow? Nocta Tech helps you fix problems fast, work smarter and reach more customers.</p>
+<div class="hero-ctas in d3">
+<a href="#contact" class="btn btn-light">Get started <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a href="#services" class="btn btn-ghost">See what we do</a>
 </div>
-<div class="hero-stats nt-in nt-d3">
-<div><strong>75%</strong><span>faster day-to-day work</span></div>
-<div><strong>80%</strong><span>increase in sales</span></div>
-<div><strong>20</strong><span>businesses helped</span></div>
+<dl class="hero-stats in d4">
+<div><dt>75%</dt><dd>faster day-to-day work</dd></div>
+<div><dt>80%</dt><dd>increase in sales</dd></div>
+<div><dt>20</dt><dd>businesses helped</dd></div>
+</dl>
 </div>
-</div>
-<div class="hero-visual" aria-hidden="true">
-<svg class="hero-rings nt-spin" viewBox="0 0 1000 1000">
-<ellipse cx="500" cy="500" rx="150" ry="48" transform="rotate(-18 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="180" ry="61" transform="rotate(-15 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="210" ry="74" transform="rotate(-12 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="240" ry="87" transform="rotate(-9 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="270" ry="100" transform="rotate(-6 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="300" ry="113" transform="rotate(-3 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="330" ry="126" transform="rotate(0 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="360" ry="139" transform="rotate(3 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="390" ry="152" transform="rotate(6 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="420" ry="165" transform="rotate(9 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="450" ry="178" transform="rotate(12 500 500)"></ellipse>
-<ellipse cx="500" cy="500" rx="480" ry="191" transform="rotate(15 500 500)"></ellipse>
-<line x1="0" y1="500" x2="1000" y2="500"></line>
-</svg>
-<div class="hero-knight nt-float"><img src="assets/knight.png" alt=""></div>
-</div>
+<div class="hero-visual in d2" aria-hidden="true">
+<svg class="hero-rings" viewBox="0 0 1000 1000"><ellipse cx="500" cy="500" rx="150" ry="48" transform="rotate(-18 500 500)"/><ellipse cx="500" cy="500" rx="180" ry="61" transform="rotate(-15 500 500)"/><ellipse cx="500" cy="500" rx="210" ry="74" transform="rotate(-12 500 500)"/><ellipse cx="500" cy="500" rx="240" ry="87" transform="rotate(-9 500 500)"/><ellipse cx="500" cy="500" rx="270" ry="100" transform="rotate(-6 500 500)"/><ellipse cx="500" cy="500" rx="300" ry="113" transform="rotate(-3 500 500)"/><ellipse cx="500" cy="500" rx="330" ry="126" transform="rotate(0 500 500)"/><ellipse cx="500" cy="500" rx="360" ry="139" transform="rotate(3 500 500)"/><ellipse cx="500" cy="500" rx="390" ry="152" transform="rotate(6 500 500)"/><ellipse cx="500" cy="500" rx="420" ry="165" transform="rotate(9 500 500)"/><ellipse cx="500" cy="500" rx="450" ry="178" transform="rotate(12 500 500)"/><ellipse cx="500" cy="500" rx="480" ry="191" transform="rotate(15 500 500)"/></svg>
+<div class="hero-knight"><img src="assets/knight.png" alt=""></div>
 </div>
 </div>
 </section>
 
-<!-- SLIDING BAND -->
-<div style="margin-top: 56px; border-top: 1px solid #1f1f1f; border-bottom: 1px solid #1f1f1f; overflow: hidden; background: #0a0a0a" aria-label="Quick fixes, better processes, better performance, new markets, product building">
-<div style="display: flex; align-items: center; justify-content: center; gap: 32px; padding: 28px 24px" aria-hidden="true">
-<img src="assets/star.png" alt="" style="width: 44px; height: 44px; flex: none; object-fit: contain">
-<div style="position: relative; flex: 0 1 640px; height: 40px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(16px, 2.2vw, 26px); color: #f2f2f2; white-space: nowrap">
-
-<span class="nt-word" style="animation-delay: 0s">QUICK TECH FIXES</span>
-
-<span class="nt-word" style="animation-delay: 3s">BETTER PROCESSES</span>
-
-<span class="nt-word" style="animation-delay: 6s">BETTER PERFORMANCE</span>
-
-<span class="nt-word" style="animation-delay: 9s">NEW MARKETS</span>
-
-<span class="nt-word" style="animation-delay: 12s">PRODUCT BUILDING</span>
-
-<span class="nt-word" style="animation-delay: 15s">MEDIA &amp; CONTENT</span>
-
-</div>
-<img src="assets/star.png" alt="" style="width: 44px; height: 44px; flex: none; object-fit: contain">
-</div>
+<div class="band" aria-label="Quick tech fixes, better processes, better performance, new markets, product building, media and content">
+<img src="assets/star.png" alt="" class="band-star">
+<div class="band-words" aria-hidden="true"><span class="band-word" style="animation-delay:0s">QUICK TECH FIXES</span><span class="band-word" style="animation-delay:3s">BETTER PROCESSES</span><span class="band-word" style="animation-delay:6s">BETTER PERFORMANCE</span><span class="band-word" style="animation-delay:9s">NEW MARKETS</span><span class="band-word" style="animation-delay:12s">PRODUCT BUILDING</span><span class="band-word" style="animation-delay:15s">MEDIA &amp; CONTENT</span></div>
+<img src="assets/star.png" alt="" class="band-star">
 </div>
 
-<!-- STATEMENT -->
-<section style="max-width: 1320px; margin: 0 auto; padding: 140px 40px 120px">
-<p class="nt-rev" style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(22px, 3.1vw, 42px); line-height: 1.32; letter-spacing: 0.01em; color: #ffffff">BIG OR SMALL, EVERY BUSINESS HITS THE SAME WALLS. <span style="color: #4d4d4d">SLOW WORK. TOOLS THAT BREAK. GROWTH THAT STALLS.</span> <span class="nt-glow">WE HELP YOU GET PAST THEM.</span></p>
+<section class="statement wrap">
+<p class="statement-text" data-words>BIG OR SMALL, EVERY BUSINESS HITS THE SAME WALLS. <span class="muted">SLOW WORK. TOOLS THAT BREAK. GROWTH THAT STALLS.</span> <span class="nt-glow">WE HELP YOU GET PAST THEM.</span></p>
 </section>
 
-<!-- WHO WE HELP -->
-<section id="who" style="max-width: 1320px; margin: 0 auto; padding: 0 40px 140px">
-<h2 style="margin: 0 0 40px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 40px); letter-spacing: 0.02em">WHO WE HELP</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px">
-<div class="nt-rev" style="border: 1px solid #262626; background: #0d0d0d; padding: 48px 40px; display: flex; flex-direction: column; gap: 20px; border-radius: 20px">
-<img src="assets/bag.png" alt="" aria-hidden="true" style="width: 96px; height: 96px; object-fit: contain">
-<span style="font-size: 12px; letter-spacing: 0.16em; color: #8a8a8a">SMALL BUSINESSES</span>
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 26px; line-height: 1.3">Run smoother.<br>Grow faster.</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #a6a6a6">You don't need a big IT team. You need someone who gets it done.</p>
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #262626; padding-top: 20px; font-size: 16px; color: #e6e6e6">
-<span>— A website and tools that just work</span>
-<span>— Less manual work, more time to sell</span>
-<span>— A clear plan to find new customers</span>
-</div>
-</div>
-<div class="nt-rev" style="border: 1px solid #5a1a10; background: radial-gradient(ellipse at 100% 0%, #3a0d06 0%, #0d0d0d 60%); padding: 48px 40px; display: flex; flex-direction: column; gap: 20px; border-radius: 20px">
-<img src="assets/gear.png" alt="" aria-hidden="true" style="width: 96px; height: 96px; object-fit: contain">
-<span class="nt-glow" style="font-size: 12px; letter-spacing: 0.16em; font-weight: 600">LARGE BUSINESSES</span>
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 26px; line-height: 1.3">Fix the bottlenecks.<br>Scale with confidence.</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #b8a3a8">When many teams and systems are involved, small problems get expensive. We fix them.</p>
-<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #3a1a12; padding-top: 20px; font-size: 16px; color: #f0e1e4">
-<span>— Faster processes across teams</span>
-<span>— Systems that perform under pressure</span>
-<span>— New markets and new products, done right</span>
-</div>
-</div>
-</div>
-</section>
-
-<!-- SERVICES -->
-<section id="services" style="max-width: 1320px; margin: 0 auto; padding: 0 40px 140px">
-<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; border-bottom: 1px solid #262626; padding-bottom: 28px">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 40px); letter-spacing: 0.02em">WHAT WE DO</h2>
-<p style="margin: 0; max-width: 420px; color: #a6a6a6; font-size: 16px; line-height: 1.55">Simple help for real business problems.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); border-left: 1px solid #262626">
-
-<article class="nt-card nt-rev" style="border-right: 1px solid #262626; border-bottom: 1px solid #262626; padding: 36px 32px 40px; min-height: 320px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background: transparent">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 13px; letter-spacing: 0.14em; color: #8a8a8a">
-<span>01</span>
-<img src="assets/sparkle.png" alt="" aria-hidden="true" style="width: 96px; height: 96px; object-fit: contain">
-</div>
-<h3 style="margin: auto 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: 0.02em; color: #ffffff">Quick tech fixes</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">Website down? System slow? App not working? We fix it fast so you can get back to business.</p>
-
+<section id="who" class="section wrap">
+<header class="section-head" data-reveal><h2>WHO WE HELP</h2></header>
+<div class="who-grid">
+<article class="card who" data-reveal>
+<img src="assets/bag.png" alt="" class="who-icon">
+<span class="eyebrow">SMALL BUSINESSES</span>
+<h3>Run smoother.<br>Grow faster.</h3>
+<p>You don't need a big IT team. You need someone who gets it done.</p>
+<ul><li>— A website and tools that just work</li><li>— Less manual work, more time to sell</li><li>— A clear plan to find new customers</li></ul>
 </article>
-
-<article class="nt-card nt-rev" style="border-right: 1px solid #262626; border-bottom: 1px solid #262626; padding: 36px 32px 40px; min-height: 320px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background: transparent">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 13px; letter-spacing: 0.14em; color: #8a8a8a">
-<span>02</span>
-<img src="assets/gear.png" alt="" aria-hidden="true" style="width: 96px; height: 96px; object-fit: contain">
-</div>
-<h3 style="margin: auto 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: 0.02em; color: #ffffff">Better processes</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">We find the slow, manual steps in how you work and make them faster, often with simple automation.</p>
-
+<article class="card who who-large" data-reveal style="--d:120ms">
+<img src="assets/gear.png" alt="" class="who-icon">
+<span class="eyebrow nt-glow">LARGE BUSINESSES</span>
+<h3>Fix the bottlenecks.<br>Scale with confidence.</h3>
+<p>When many teams and systems are involved, small problems get expensive. We fix them.</p>
+<ul><li>— Faster processes across teams</li><li>— Systems that perform under pressure</li><li>— New markets and new products, done right</li></ul>
 </article>
-
-<article class="nt-card nt-rev" style="border-right: 1px solid #262626; border-bottom: 1px solid #262626; padding: 36px 32px 40px; min-height: 320px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background: transparent">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 13px; letter-spacing: 0.14em; color: #8a8a8a">
-<span>03</span>
-<img src="assets/dollar.png" alt="" aria-hidden="true" style="width: 96px; height: 96px; object-fit: contain">
-</div>
-<h3 style="margin: auto 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: 0.02em; color: #ffffff">Better performance</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">We help your team, tools and numbers do more, so you get better results from what you already have.</p>
-
-</article>
-
-<article class="nt-card nt-rev" style="border-right: 1px solid #262626; border-bottom: 1px solid #262626; padding: 36px 32px 40px; min-height: 320px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background: transparent">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 13px; letter-spacing: 0.14em; color: #8a8a8a">
-<span>04</span>
-<img src="assets/knight.png" alt="" aria-hidden="true" style="width: 96px; height: 96px; object-fit: contain">
-</div>
-<h3 style="margin: auto 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: 0.02em; color: #ffffff">Entering new markets</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">Going into a new city, country or customer group? We plan how to enter and what to do first.</p>
-
-</article>
-
-<article class="nt-card nt-rev" style="border-right: 1px solid #262626; border-bottom: 1px solid #262626; padding: 36px 32px 40px; min-height: 320px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background: transparent">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 13px; letter-spacing: 0.14em; color: #8a8a8a">
-<span>05</span>
-<img src="assets/sparkle.png" alt="" aria-hidden="true" style="width: 96px; height: 96px; object-fit: contain">
-</div>
-<h3 style="margin: auto 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: 0.02em; color: #ffffff">Building products</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">Have an idea for an app or digital product? We design it, build it and keep it running well.</p>
-
-</article>
-
-<article class="nt-card nt-rev" style="border-right: 1px solid #262626; border-bottom: 1px solid #262626; padding: 36px 32px 40px; min-height: 320px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; background: linear-gradient(135deg, #FF4A1C 0%, #F01438 100%)">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; font-size: 13px; letter-spacing: 0.14em; color: #0a0003">
-<span>06</span>
-
-</div>
-<h3 style="margin: auto 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: 0.02em; color: #0a0003">Not sure where to start?</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #1a0408">Send us a message. Tell us what's going on and we'll tell you what to fix first.</p>
-<a href="https://wa.me/2348059972719" target="_blank" rel="noopener" style="align-self: flex-start; text-decoration: none; background: #0a0003; color: #ffffff; font-size: 14px; font-weight: 600; padding: 12px 20px; border-radius: 999px; margin-top: 4px">Send a message</a>
-</article>
-
 </div>
 </section>
 
-<!-- IN PRACTICE -->
-<section id="work" style="max-width: 1320px; margin: 0 auto; padding: 0 40px 140px">
-<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; border-bottom: 1px solid #262626; padding-bottom: 28px; margin-bottom: 72px">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 40px); letter-spacing: 0.02em">WHAT THAT LOOKS LIKE</h2>
-<p style="margin: 0; max-width: 420px; color: #a6a6a6; font-size: 16px; line-height: 1.55">Three ways we show up for your business, day to day.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 120px">
-<div style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div class="nt-photo nt-rev" style="flex: 1 1 460px; min-width: 0; height: 560px; border: 1px solid #262626"><img src="assets/planning.jpg" alt="Laptop, tablet calendar and open planner on a desk" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
-<div class="nt-rev" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding: 8px 8px">
-<span class="nt-glow" style="font-size: 12px; letter-spacing: 0.18em; font-weight: 600; align-self: flex-start">PLANNING &amp; STRATEGY</span>
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.08; letter-spacing: -0.01em; color: #ffffff">A clear plan before we touch anything.</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #a6a6a6; max-width: 480px">We sit with you, look at your numbers and map out what to fix, what to build and where to grow. Step by step, with dates you can hold us to.</p>
-<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #262626; padding-top: 22px; font-size: 16px; color: #e6e6e6">
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Business and process review</span>
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Market entry plans for new cities and customers</span>
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Roadmaps for new products</span>
-</div>
-<a href="#contact" style="align-self: flex-start; margin-top: 6px; text-decoration: none; border: 1px solid #4a4a4a; color: #f2f2f2; font-size: 15px; font-weight: 500; padding: 14px 24px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px">Plan with us<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div class="nt-rev" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding: 8px 8px">
-<span class="nt-glow" style="font-size: 12px; letter-spacing: 0.18em; font-weight: 600; align-self: flex-start">DIGITAL FIXES &amp; AUTOMATION</span>
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.08; letter-spacing: -0.01em; color: #ffffff">Less firefighting. More time for what matters.</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #a6a6a6; max-width: 480px">We fix what breaks and automate the boring parts, so your business keeps running, even when you step away.</p>
-<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #262626; padding-top: 22px; font-size: 16px; color: #e6e6e6">
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Fast fixes for websites, apps and systems</span>
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Automatic reports, invoices and follow-ups</span>
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Tools your team actually enjoys using</span>
-</div>
-<a href="#contact" style="align-self: flex-start; margin-top: 6px; text-decoration: none; border: 1px solid #4a4a4a; color: #f2f2f2; font-size: 15px; font-weight: 500; padding: 14px 24px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px">Fix it with us<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</div>
-<div class="nt-photo nt-rev" style="flex: 1 1 460px; min-width: 0; height: 560px; border: 1px solid #262626"><img src="assets/automation.jpg" alt="Person working on a laptop, relaxed in a studio chair" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div class="nt-photo nt-rev" style="flex: 1 1 460px; min-width: 0; height: 560px; border: 1px solid #262626"><img src="assets/media.jpg" alt="Professional camera on a rig in studio light" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
-<div class="nt-rev" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px; padding: 8px 8px">
-<span class="nt-glow" style="font-size: 12px; letter-spacing: 0.18em; font-weight: 600; align-self: flex-start">MEDIA SERVICES</span>
-<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(28px, 3.2vw, 46px); line-height: 1.08; letter-spacing: -0.01em; color: #ffffff">Content that gets your business noticed.</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #a6a6a6; max-width: 480px">Good work deserves to be seen. We create photos, videos and campaigns that tell your story and bring in customers.</p>
-<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #262626; padding-top: 22px; font-size: 16px; color: #e6e6e6">
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Photo and video production</span>
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Brand campaigns and product launches</span>
-<span style="display: flex; gap: 12px; align-items: baseline"><span style="width: 6px; height: 6px; border-radius: 50%; background: #d9d9d9; flex: none; transform: translateY(-2px)"></span>Social media content that sells</span>
-</div>
-<a href="#contact" style="align-self: flex-start; margin-top: 6px; text-decoration: none; border: 1px solid #4a4a4a; color: #f2f2f2; font-size: 15px; font-weight: 500; padding: 14px 24px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px">Create with us<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
-</div>
-</div>
+<section id="services" class="section wrap">
+<header class="section-head" data-reveal><h2>WHAT WE DO</h2><p>Simple help for real business problems.</p></header>
+<div class="svc-grid">
+<article class="card svc" data-reveal style="--d:0ms">
+<div class="svc-top"><span class="num">01</span><img src="assets/sparkle.png" alt="" class="svc-icon"></div>
+<h3>Quick tech fixes</h3><p>Website down? System slow? App not working? We fix it fast so you can get back to business.</p></article>
+<article class="card svc" data-reveal style="--d:90ms">
+<div class="svc-top"><span class="num">02</span><img src="assets/gear.png" alt="" class="svc-icon"></div>
+<h3>Better processes</h3><p>We find the slow, manual steps in how you work and make them faster, often with simple automation.</p></article>
+<article class="card svc" data-reveal style="--d:180ms">
+<div class="svc-top"><span class="num">03</span><img src="assets/dollar.png" alt="" class="svc-icon"></div>
+<h3>Better performance</h3><p>We help your team, tools and numbers do more, so you get better results from what you already have.</p></article>
+<article class="card svc" data-reveal style="--d:0ms">
+<div class="svc-top"><span class="num">04</span><img src="assets/knight.png" alt="" class="svc-icon"></div>
+<h3>Entering new markets</h3><p>Going into a new city, country or customer group? We plan how to enter and what to do first.</p></article>
+<article class="card svc" data-reveal style="--d:90ms">
+<div class="svc-top"><span class="num">05</span><img src="assets/sparkle.png" alt="" class="svc-icon"></div>
+<h3>Building products</h3><p>Have an idea for an app or digital product? We design it, build it and keep it running well.</p></article>
+<article class="card svc svc-cta" data-reveal style="--d:180ms">
+<span class="num">06</span>
+<h3>Not sure where to start?</h3><p>Send us a message. Tell us what's going on and we'll tell you what to fix first.</p>
+<a href="https://wa.me/2348059972719" target="_blank" rel="noopener" class="btn btn-dark">Send a message</a></article>
 </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section id="approach" style="max-width: 1320px; margin: 0 auto; padding: 0 40px 140px">
-<div style="border: 1px solid #262626; background: linear-gradient(180deg, #111111 0%, #070707 100%); padding: 56px 48px; border-radius: 20px">
-<div style="display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 56px">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 40px); line-height: 1.2; letter-spacing: 0.02em">HOW IT WORKS</h2>
-<p style="margin: 0; max-width: 420px; color: #a6a6a6; font-size: 16px; line-height: 1.55">Four simple steps. No jargon.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
-
-<div class="nt-rev" style="border-top: 1px solid #4a4a4a; padding-top: 24px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: center">
-<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px" class="nt-glow">01</span>
-<img src="assets/chat.png" alt="" aria-hidden="true" style="width: 80px; height: 80px; object-fit: contain">
-</div>
-<h3 style="margin: 0; font-size: 14px; letter-spacing: 0.16em; font-weight: 600; color: #ffffff">WE LISTEN</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">You tell us what's not working or what you want to achieve.</p>
-</div>
-
-<div class="nt-rev" style="border-top: 1px solid #4a4a4a; padding-top: 24px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: center">
-<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px" class="nt-glow">02</span>
-<img src="assets/pens.png" alt="" aria-hidden="true" style="width: 80px; height: 80px; object-fit: contain">
-</div>
-<h3 style="margin: 0; font-size: 14px; letter-spacing: 0.16em; font-weight: 600; color: #ffffff">WE CHECK</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">We look closely at your business and find the real problem.</p>
-</div>
-
-<div class="nt-rev" style="border-top: 1px solid #4a4a4a; padding-top: 24px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: center">
-<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px" class="nt-glow">03</span>
-<img src="assets/bolt.png" alt="" aria-hidden="true" style="width: 80px; height: 80px; object-fit: contain">
-</div>
-<h3 style="margin: 0; font-size: 14px; letter-spacing: 0.16em; font-weight: 600; color: #ffffff">WE FIX</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">We put the solution in place, quickly, with your team in the loop.</p>
-</div>
-
-<div class="nt-rev" style="border-top: 1px solid #4a4a4a; padding-top: 24px; display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: center">
-<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px" class="nt-glow">04</span>
-<img src="assets/plane.png" alt="" aria-hidden="true" style="width: 80px; height: 80px; object-fit: contain">
-</div>
-<h3 style="margin: 0; font-size: 14px; letter-spacing: 0.16em; font-weight: 600; color: #ffffff">WE GROW WITH YOU</h3>
-<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a6a6a6">We keep measuring and improving as your business grows.</p>
-</div>
-
-</div>
+<section id="work" class="section wrap">
+<header class="section-head" data-reveal><h2>WHAT THAT LOOKS LIKE</h2><p>Three ways we show up for your business, day to day.</p></header>
+<div class="features">
+<div class="feature">
+<figure class="feature-media" data-reveal><img src="assets/planning.jpg" alt="Laptop, tablet calendar and open planner on a desk" loading="lazy"></figure>
+<div class="feature-copy" data-reveal style="--d:120ms">
+<span class="eyebrow nt-glow">PLANNING &amp; STRATEGY</span>
+<h3>A clear plan before we touch anything.</h3><p>We sit with you, look at your numbers and map out what to fix, what to build and where to grow. Step by step, with dates you can hold us to.</p><ul><li>Business and process review</li><li>Market entry plans for new cities and customers</li><li>Roadmaps for new products</li></ul>
+<a href="#contact" class="link-arrow">Plan with us <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></div>
+<div class="feature flip">
+<figure class="feature-media" data-reveal><img src="assets/automation.jpg" alt="Person working on a laptop, relaxed in a studio chair" loading="lazy"></figure>
+<div class="feature-copy" data-reveal style="--d:120ms">
+<span class="eyebrow nt-glow">DIGITAL FIXES &amp; AUTOMATION</span>
+<h3>Less firefighting. More time for what matters.</h3><p>We fix what breaks and automate the boring parts, so your business keeps running, even when you step away.</p><ul><li>Fast fixes for websites, apps and systems</li><li>Automatic reports, invoices and follow-ups</li><li>Tools your team actually enjoys using</li></ul>
+<a href="#contact" class="link-arrow">Fix it with us <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></div>
+<div class="feature">
+<figure class="feature-media" data-reveal><img src="assets/media.jpg" alt="Professional camera on a rig in studio light" loading="lazy"></figure>
+<div class="feature-copy" data-reveal style="--d:120ms">
+<span class="eyebrow nt-glow">MEDIA SERVICES</span>
+<h3>Content that gets your business noticed.</h3><p>Good work deserves to be seen. We create photos, videos and campaigns that tell your story and bring in customers.</p><ul><li>Photo and video production</li><li>Brand campaigns and product launches</li><li>Social media content that sells</li></ul>
+<a href="#contact" class="link-arrow">Create with us <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></div>
 </div>
 </section>
 
-<!-- RESULTS -->
-<section id="impact" style="max-width: 1320px; margin: 0 auto; padding: 0 40px 140px">
-<div style="display: flex; flex-wrap: wrap; border: 1px solid #262626; border-radius: 20px; overflow: hidden">
-<div style="flex: 999 1 460px; min-width: 0; padding: 56px 48px; display: flex; flex-direction: column; justify-content: space-between; gap: 48px; background: #000">
-<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 40px); line-height: 1.2; letter-spacing: 0.02em">RESULTS YOU<br>CAN SEE</h2>
-<p style="margin: 0; max-width: 440px; font-size: 16px; line-height: 1.6; color: #a6a6a6; border-top: 1px solid #262626; padding-top: 24px">We measure before we start and after we finish, so you know exactly what changed.</p>
+<section id="approach" class="section wrap">
+<header class="section-head" data-reveal><h2>HOW IT WORKS</h2><p>Four simple steps. No jargon.</p></header>
+<ol class="steps">
+<li class="step" data-reveal style="--d:0ms">
+<img src="assets/chat.png" alt="" class="step-icon"><span class="step-num nt-glow">01</span>
+<h3>WE LISTEN</h3><p>You tell us what's not working or what you want to achieve.</p></li>
+<li class="step" data-reveal style="--d:110ms">
+<img src="assets/pens.png" alt="" class="step-icon"><span class="step-num nt-glow">02</span>
+<h3>WE CHECK</h3><p>We look closely at your business and find the real problem.</p></li>
+<li class="step" data-reveal style="--d:220ms">
+<img src="assets/bolt.png" alt="" class="step-icon"><span class="step-num nt-glow">03</span>
+<h3>WE FIX</h3><p>We put the solution in place, quickly, with your team in the loop.</p></li>
+<li class="step" data-reveal style="--d:330ms">
+<img src="assets/plane.png" alt="" class="step-icon"><span class="step-num nt-glow">04</span>
+<h3>WE GROW WITH YOU</h3><p>We keep measuring and improving as your business grows.</p></li>
+</ol>
+</section>
+
+<section id="impact" class="section wrap">
+<div class="impact">
+<div class="impact-copy" data-reveal>
+<h2>RESULTS YOU<br>CAN SEE</h2>
+<p>We measure before we start and after we finish, so you know exactly what changed.</p>
 </div>
-<div style="flex: 1 1 280px; min-width: 0; padding: 56px 40px; background: #161616; display: flex; flex-direction: column; justify-content: space-between; gap: 48px">
-<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px; color: #ffffff">75%</div><div style="border-top: 1px solid #3a3a3a; margin-top: 16px; padding-top: 12px; color: #bdbdbd; font-size: 15px">faster day-to-day work</div></div>
-<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px; color: #ffffff">20</div><div style="border-top: 1px solid #3a3a3a; margin-top: 16px; padding-top: 12px; color: #bdbdbd; font-size: 15px">businesses helped</div></div>
-</div>
-<div style="flex: 1 1 280px; min-width: 0; padding: 56px 40px; background: linear-gradient(135deg, #FF4A1C 0%, #F01438 100%); display: flex; flex-direction: column; justify-content: space-between; gap: 48px">
-<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px; color: #0a0003">80%</div><div style="border-top: 1px solid rgba(10,0,4,0.35); margin-top: 16px; padding-top: 12px; color: #0a0003; font-size: 15px">increase in sales</div></div>
-<div><div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 56px; color: #0a0003">72%</div><div style="border-top: 1px solid rgba(10,0,4,0.35); margin-top: 16px; padding-top: 12px; color: #0a0003; font-size: 15px">less manual work</div></div>
-</div>
+<dl class="impact-stats">
+<div data-reveal style="--d:0ms"><dt>75%</dt><dd>faster day-to-day work</dd></div>
+<div data-reveal style="--d:90ms"><dt>20</dt><dd>businesses helped</dd></div>
+<div data-reveal style="--d:180ms"><dt class="nt-glow">80%</dt><dd>increase in sales</dd></div>
+<div data-reveal style="--d:270ms"><dt class="nt-glow">72%</dt><dd>less manual work</dd></div>
+</dl>
 </div>
 </section>
 
-<!-- CTA -->
-<section id="contact" style="max-width: 1320px; margin: 0 auto; padding: 0 40px 120px">
-<div style="position: relative; border: 1px solid #3a120a; padding: 96px 48px; text-align: center; overflow: hidden; border-radius: 20px; background: radial-gradient(ellipse at 50% 130%, #e0301a 0%, #4a0c05 35%, #0a0a0a 70%)">
-<p style="margin: 0 0 20px; font-size: 12px; letter-spacing: 0.18em; color: #ffab8a">LET'S TALK</p>
-<h2 style="margin: 0 auto; max-width: 900px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(26px, 4vw, 56px); line-height: 1.15; letter-spacing: 0.02em">TELL US WHAT'S NOT WORKING.<br><span class="nt-chrome">WE'LL FIX IT.</span></h2>
-<p style="margin: 24px auto 40px; max-width: 520px; color: #e6cfd4; font-size: 17px; line-height: 1.55">Small shop or large company, we'd love to hear from you.</p>
-<div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap">
-<a href="https://wa.me/2348059972719" target="_blank" rel="noopener" style="text-decoration: none; background: #ffffff; color: #0a0003; font-weight: 600; font-size: 15px; padding: 16px 28px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"></path></svg>Send a message</a>
-<a href="mailto:noctatech95@gmail.com" style="text-decoration: none; border: 1px solid rgba(255,255,255,0.45); color: #ffffff; font-size: 15px; padding: 16px 28px; border-radius: 999px">noctatech95@gmail.com</a>
+<section id="contact" class="section wrap">
+<div class="cta" data-reveal>
+<span class="eyebrow eyebrow-warm">LET'S TALK</span>
+<h2>TELL US WHAT'S NOT WORKING.<br><span class="nt-chrome">WE'LL FIX IT.</span></h2>
+<p>Small shop or large company, we'd love to hear from you.</p>
+<div class="cta-buttons">
+<a href="https://wa.me/2348059972719" target="_blank" rel="noopener" class="btn btn-light"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/></svg>Send a message</a>
+<a href="mailto:noctatech95@gmail.com" class="btn btn-ghost">noctatech95@gmail.com</a>
 </div>
 </div>
 </section>
+</main>
 
-<!-- FOOTER -->
-<footer style="max-width: 1320px; margin: 0 auto; padding: 48px 40px 40px; border-top: 1px solid #1f1f1f; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; font-size: 13px; color: #8a8a8a">
-<img src="assets/logo.png" alt="Nocta Technologies" style="height: 32px; width: auto">
+<footer class="footer wrap">
+<img src="assets/logo.png" alt="Nocta Technologies" class="footer-logo">
 <span>Nocta Technologies and Media Services · Lagos, Nigeria</span>
 <span>noctatech.xyz · © 2026 Nocta Tech</span>
 </footer>
 
-</div>
-</main>
 <script src="script.js" defer></script>
 </body>
 </html>
