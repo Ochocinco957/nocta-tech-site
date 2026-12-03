@@ -1,0 +1,43 @@
+/* Nocta Tech — noctatech.xyz */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#050505;-webkit-font-smoothing:antialiased}
+a{color:#d9d9d9}a:hover{color:#ffffff}
+.nt-nav-links{display:flex}
+@media (max-width:860px){.nt-nav-links{display:none}.nt-hide-sm{display:none}}
+@keyframes ntFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes ntWord{0%{opacity:0;filter:blur(14px);letter-spacing:.45em;transform:translateY(6px)}4%,14%{opacity:1;filter:blur(0);letter-spacing:.06em;transform:none}18.5%,100%{opacity:0;filter:blur(14px);letter-spacing:.25em;transform:translateY(-6px)}}
+.nt-word{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;animation:ntWord 18s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes ntPulse{0%,100%{opacity:.45;transform:scale(1)}50%{opacity:.75;transform:scale(1.12)}}
+@keyframes ntSpin{to{transform:rotate(360deg)}}
+@keyframes ntSlide{to{transform:translateX(-50%)}}
+@keyframes ntRise{from{transform:translateY(36px)}to{transform:none}}
+@keyframes ntIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.nt-float{animation:ntFloat 9s cubic-bezier(.45,0,.55,1) infinite}.nt-pulse{animation:ntPulse 6s ease-in-out infinite}
+.nt-spin{animation:ntSpin 90s linear infinite;transform-origin:50% 43%}.nt-track{animation:ntSlide 28s linear infinite}
+.nt-in{animation:ntIn .9s cubic-bezier(.2,.7,.2,1) both}.nt-d1{animation-delay:.15s}.nt-d2{animation-delay:.3s}.nt-d3{animation-delay:.45s}
+@supports (animation-timeline: view()){.nt-rev{animation:ntRise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+.nt-card{transition:transform .35s ease,box-shadow .35s ease}.nt-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,.6)}
+.nt-card img{transition:transform .5s ease}.nt-card:hover img{transform:scale(1.1) rotate(-6deg)}
+@keyframes ntDrift1{to{transform:translate(18vw,14vh) scale(1.25)}}
+@keyframes ntDrift2{to{transform:translate(-16vw,-12vh) scale(1.2)}}
+@keyframes ntPan{to{transform:translate(32px,32px)}}
+@keyframes ntSweep{0%{transform:translateX(0)}55%,100%{transform:translateX(190vw)}}
+.nt-root>*:not(.nt-bg){position:relative;z-index:1}
+.nt-photo{overflow:hidden;border-radius:20px}.nt-photo img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.nt-photo:hover img{transform:scale(1.05)}
+@keyframes ntShine{to{background-position:220% center}}
+.nt-glow{background:linear-gradient(100deg,#FFB24A 0%,#FF5A1C 30%,#FF1E3C 60%,#FFB24A 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 16px rgba(255,70,28,.45));animation:ntShine 9s linear infinite}
+.nt-chrome{background:linear-gradient(175deg,#ffffff 0%,#d4d4d4 35%,#6e6e6e 52%,#f2f2f2 70%,#9a9a9a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 14px rgba(255,255,255,.18))}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+img{max-width:100%}
+
+/* Scroll reveal fallback for browsers without scroll-driven animations (Safari, Firefox) */
+.nt-rev.js-rev{transform:translateY(36px);transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.nt-rev.js-rev.is-in{transform:none}
+@media (prefers-reduced-motion:reduce){.nt-rev.js-rev{transform:none}}
+
+/* Phones: tighter side margins */
+@media (max-width:600px){
+  main header, main section, main footer{padding-left:18px!important;padding-right:18px!important}
+  #approach > div, #contact > div, #impact > div > div{padding-left:24px!important;padding-right:24px!important}
+}
