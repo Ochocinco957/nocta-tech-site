@@ -84,3 +84,10 @@ img{max-width:100%}
   .hero-stats span{font-size:12px}
   .hero-stats div{padding-right:10px}.hero-stats div+div{padding-left:10px}
 }
+
+/* Hero pill: business scales */
+.hero-pill{gap:12px;padding:9px 18px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#d9d9d9;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border-color:#2e2e2e}
+.hero-pill i{width:3px;height:3px;border-radius:50%;background:#6a6a6a;display:inline-block}
+.hero-dot{position:relative;width:6px;height:6px;background:#e6e6e6}
+.hero-dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid rgba(255,255,255,.5);animation:ntPing 2.6s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes ntPing{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.2);opacity:0}}
