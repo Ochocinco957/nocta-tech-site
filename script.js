@@ -8,6 +8,19 @@
   function onScrollNav() { nav.classList.toggle('scrolled', window.scrollY > 24); }
   window.addEventListener('scroll', onScrollNav, { passive: true }); onScrollNav();
 
+  // Mobile menu
+  var toggle = document.querySelector('.nav-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    document.querySelectorAll('.mobile-menu a').forEach(function (a) {
+      a.addEventListener('click', function () { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); });
+    });
+  }
+
   if (reduce || !('IntersectionObserver' in window)) return;
   root.classList.add('js');
 

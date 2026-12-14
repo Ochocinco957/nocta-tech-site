@@ -2,8 +2,15 @@
 
 Static website for Nocta Technologies and Media Services. Plain HTML, CSS and a small script. No build step.
 
+## Pages
+- index.html: Home (/)
+- services.html: Services (/services)
+- how-it-works.html: How it works (/how-it-works)
+- about.html: About (/about)
+- contact.html: Contact (/contact)
+- vercel.json: clean URLs (no .html)
+
 ## Files
-- index.html: the page
 - styles.css: styles and animations
 - script.js: scroll slide-up for Safari/Firefox
 - assets/: logo, icons, photos, favicon, social preview image
